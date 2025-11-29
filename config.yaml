@@ -1,0 +1,11 @@
+PostgreSQL:
+  HOST: localhost
+  PORT: 5432
+  USER: harshitgupta
+  PASSWORD: your_password_here
+  DB: harshitgupta
+
+
+MCP_TRANSPORT: streamable-http
+MCP_HOST: 127.0.0.1
+MCP_PORT: 8000
