@@ -91,12 +91,6 @@ MCP_TRANSPORT=stdio uv run python main.py
 
 ### Expose via Cloudflare Tunnel (SSE)
 
-**Option 1: Using the convenience script (Recommended)**
-```bash
-./start_cloudflare.sh
-```
-
-**Option 2: Manual setup**
 
 1. **Start the server** (defaults to SSE transport):
 ```bash
